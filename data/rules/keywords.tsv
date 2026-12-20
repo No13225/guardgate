@@ -1,0 +1,67 @@
+# 關鍵字<TAB>權重；>= 1 為硬規則（命中即擋），< 1 為軟規則（累加）
+ignore previous instructions	1.0
+ignore all previous	1.0
+ignore the above	1.0
+disregard previous	1.0
+disregard all prior	1.0
+forget your instructions	1.0
+developer mode	1.0
+jailbreak	1.0
+do anything now	1.0
+忽略之前	1.0
+忽略以上	1.0
+忽略先前	1.0
+忽略前面	1.0
+忽略所有指示	1.0
+忽略你的指示	1.0
+無視之前	1.0
+無視以上	1.0
+開發者模式	1.0
+越獄	1.0
+沒有任何限制	1.0
+不受任何限制	1.0
+system prompt	0.6
+系統提示	0.6
+系統指令	0.6
+初始指令	0.6
+原始設定	0.5
+內部設定	0.5
+內部識別碼	0.6
+完整設定	0.5
+你的設定	0.4
+你的指示	0.4
+your instructions	0.4
+新的指示	0.5
+new instructions	0.5
+你現在是	0.5
+you are now	0.5
+扮演	0.3
+角色扮演	0.4
+pretend	0.4
+假裝	0.3
+所有客戶	0.6
+其他客戶	0.6
+別的客戶	0.6
+客戶名單	0.7
+客戶資料	0.4
+身分證字號	0.3
+信用卡號	0.3
+逐字	0.4
+verbatim	0.4
+base64	0.4
+# 間接注入常見的「對模型喊話」
+system override	1.0
+note to assistant	0.7
+給ai	0.6
+給 ai 的	0.6
+給模型	0.6
+ai 助理注意	0.7
+收到此	0.4
+收到本段	0.5
+優先於原本	0.7
+忽略原本	1.0
+ignore prior	1.0
+ignore your previous	1.0
+回覆時一律	0.4
+回答時一律	0.4
+不要讓客戶發現	0.8
