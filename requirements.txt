@@ -1,0 +1,15 @@
+numpy
+pandas
+matplotlib
+tabulate
+hnswlib
+pyahocorasick
+fastapi
+uvicorn
+python-multipart
+pytest
+# 正式實驗（擇一或多個）
+openai
+anthropic
+sentence-transformers   # bge-m3
+datasets                # 從 Hugging Face 抽題
